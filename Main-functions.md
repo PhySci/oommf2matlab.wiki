@@ -30,6 +30,9 @@ Calculate and save FFT tranformation of magnetization (or magnetic field) from t
 * destination - folder to save FFT (current folder)
 * source '    - folder to read data from (current folder)
 
+Important!!! Ground magnetization state should be saved as "static.stc" in the current folder. 
+
 Example:
- Calculate and save FFT for X and Z projections of magnetization with background subtraction
+ Calculate and save FFT for X and Z projections of magnetization with background subtraction.
+
     sim.makeFFT('background',true,'proj','xz')
