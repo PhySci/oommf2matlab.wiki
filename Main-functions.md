@@ -28,4 +28,8 @@ Calculate and save FFT tranformation of magnetization (or magnetic field) from t
 * windFunc   - apply window function (false)
 * value      - which physical calculate FFT for: M - magnetization, H - magnetic field (M)
 * destination - folder to save FFT (current folder)
-* source '    - folder to read data from (current folder) 
+* source '    - folder to read data from (current folder)
+
+Example:
+ Calculate and save FFT for X and Z projections of magnetization with background subtraction
+    sim.makeFFT('background',true,'proj','xz')
