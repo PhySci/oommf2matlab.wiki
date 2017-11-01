@@ -18,7 +18,8 @@ Example:
 
     sim.scanFolder(pwd,'fileBase','m_','fileExt','ovf','deleteFiles',true);
 
-## makeFFT - calculate and save FFT tranformation of magnetization (or magnetic field) from time to frequency domain. 
+## makeFFT
+Calculate and save FFT tranformation of magnetization (or magnetic field) from time to frequency domain. 
 
 #### Parameters (default values in brackets):
 * background - subtract background? For instance, ground magnetization state. (true)      
