@@ -36,3 +36,5 @@ Example:
  Calculate and save FFT for X and Z projections of magnetization with background subtraction.
 
     sim.makeFFT('background',true,'proj','xz')
+
+As a result, FFT files "MxFFT.mat" and "MzFFT.mat" will appear in the current folder. 
