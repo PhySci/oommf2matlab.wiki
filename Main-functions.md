@@ -1,8 +1,9 @@
 Here main functions of the package will be described.
 
-### scanFolder
+## scanFolder
 Scan folder, read results of micromagetic simulations and  files, save data to MatLab files.
-Parameters (default values in brakets):
+
+#### Parameters (default values in brakets):
 * path - path to the folder (current folder)
 * deleteFiles - delete raw data (false)
 * showMemory - show memory consumption (false) 
