@@ -3,7 +3,7 @@ Here main functions of the package will be described.
 ## scanFolder
 Scan folder, read results of micromagetic simulations and  files, save data to MatLab files.
 
-#### Parameters (default values in brakets):
+#### Parameters (default values in brackets):
 * path - path to the folder (current folder)
 * deleteFiles - delete raw data (false)
 * showMemory - show memory consumption (false) 
@@ -17,3 +17,14 @@ Example:
   Read in the current folder all files of the form "m_***.ovf", delete them, save data to matlab files Mx.mat, My.mat, Mz.mat:
 
     sim.scanFolder(pwd,'fileBase','m_','fileExt','ovf','deleteFiles',true);
+
+## makeFFT - calculate and save FFT tranformation of magnetization (or magnetic field) from time to frequency domain. 
+
+#### Parameters (default values in brackets):
+* background - subtract background? For instance, ground magnetization state. (true)      
+* chunk      - process data chuck by chunck?  (false)
+* proj       - projection FFT will be calculated for (xyz)
+* windFunc   - apply window function (false)
+* value      - which physical calculate FFT for: M - magnetization, H - magnetic field (M)
+* destination - folder to save FFT (current folder)
+* source '    - folder to read data from (current folder) 
