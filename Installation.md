@@ -1,4 +1,6 @@
-How to install the package:
+If you are familiar with Git, than clone the package and make in visible for MatLab (add to MatLab search path). Otherwise...
+
+<u>How to install the package:</u>
 
 1. Open page https://github.com/PhySci/oommf2matlab in your browser.
 
