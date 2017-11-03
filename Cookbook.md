@@ -6,13 +6,12 @@ Lets suppose you have already installed the package (if not yet, [do it](/PhySci
 1. Open in Matlab the folder where raw micromagnetic results are.
 
 2. Create the instance of class OOMMF_sim
-    
-    sim = OOMMF_sim;
+     sim = OOMMF_sim;
 
-You will see message "OOMMF_sim object was created" if everything is fine.
+   You will see message "OOMMF_sim object was created" if everything is fine.
 
 3. Convert raw data into MatLab files using [scanFolder](/PhySci/oommf2matlab/wiki/Main-functions#scanfolder) method:
 
-    sim.scanFolder(pwd,'fileBase','m_','fileExt','ovf')   
+     sim.scanFolder(pwd,'fileBase','m_','fileExt','ovf')   
 
-Here we suppose that name of raw files looks like "m_01234.ovf". Result of function execution is four MatLab files - _Mx.mat_, _My.mat_, _Mz.mat_ with 4D arrays of magnetization projections and _params.mat_ file with extracted parameters of the micromagnetic model.
+  Here we suppose that name of raw files looks like "m_01234.ovf". Result of function execution is four MatLab files - _Mx.mat_, _My.mat_, _Mz.mat_ with 4D arrays of magnetization projections and _params.mat_ file with extracted parameters of the micromagnetic model.
