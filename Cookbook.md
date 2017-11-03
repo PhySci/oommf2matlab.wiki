@@ -1,4 +1,14 @@
 Here I will share my receipts for cooking of micromagnetic simulations.
 
 ### Preliminary work
-Lets suppose you have already installed the package (if not, [do it](/PhySci/oommf2matlab/wiki/Installation))   
+Lets suppose you have already installed the package (if not, [do it](/PhySci/oommf2matlab/wiki/Installation)) and finished simulation. Now, we have to do some preliminary preparation.
+
+1. Open in Matlab the folder where raw micromagnetic results are.
+
+2. Create the instance of class OOMMF_sim
+    
+    sim = OOMMF_sim;
+
+You will see message "OOMMF_sim object was created" if everything is fine.
+
+3.    
