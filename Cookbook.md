@@ -7,7 +7,7 @@ Lets suppose you have already installed the package (if not, [do it](/PhySci/oom
 
 2. Create the instance of class OOMMF_sim
     
-      sim = OOMMF_sim;
+    sim = OOMMF_sim;
 
 You will see message "OOMMF_sim object was created" if everything is fine.
 
