@@ -11,4 +11,6 @@ Lets suppose you have already installed the package (if not, [do it](/PhySci/oom
 
 You will see message "OOMMF_sim object was created" if everything is fine.
 
-3.    
+3. Convert raw data into MatLab files using [scanFolder](/PhySci/oommf2matlab/wiki/Main-functions#scanfolder) method.
+
+    sim.scanFolder(pwd,'fileBase','m_','fileExt','ovf')   
