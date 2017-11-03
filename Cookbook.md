@@ -11,6 +11,8 @@ Lets suppose you have already installed the package (if not yet, [do it](/PhySci
 
 You will see message "OOMMF_sim object was created" if everything is fine.
 
-3. Convert raw data into MatLab files using [scanFolder](/PhySci/oommf2matlab/wiki/Main-functions#scanfolder) method.
+3. Convert raw data into MatLab files using [scanFolder](/PhySci/oommf2matlab/wiki/Main-functions#scanfolder) method:
 
     sim.scanFolder(pwd,'fileBase','m_','fileExt','ovf')   
+
+Here we suppose that name of raw files looks like "m_01234.ovf". Result of function execution is four MatLab files - _Mx.mat_, _My.mat_, _Mz.mat_ with 4D arrays of magnetization projections and _params.mat_ file with extracted parameters of the micromagnetic model.
