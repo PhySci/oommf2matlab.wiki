@@ -60,4 +60,4 @@ Plot 2D map (wavevector-frequency) of dispersion relation for one projection of 
 
 Example: 
   sim.plotDispersion('value','M','freqLimit',[0 400], 'proj','x','waveLimit',[-700 700])
-[img/dispMxLog.png]
+[[img/dispMxLog.png]]
