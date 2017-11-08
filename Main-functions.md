@@ -38,3 +38,25 @@ Example:
     sim.makeFFT('background',true,'proj','xz')
 
 As a result, FFT files "MxFFT.mat" and "MzFFT.mat" will appear in the current folder. 
+
+##  plotDispersion
+
+Plot 2D map (wavevector-frequency) of dispersion relation for one projection of magnetization (or magnetic field). The method uses precalculated FFT in time domain (i.e. files MxFFT.mat, MyFFT.mat, MzFFT.mat) and "params.mat".
+
+#### Parameters (default values in brackets):
+* xRange, yRange, zRange - range of x, y and z coordinates consequently. Each parameter is a couple of integer numbers of cells [firsCell, lastCell]. These three parameters allow on to plot dispersion relation for a certain part of the model only. As a default, dispersion map for the whole system will be plotted.
+* freqLimit - couple of numbers which define the lowest and highest frequencies of the dispersion map (in GHz). Setting of wide frequency limit allows to save time.  Default value is [0, 50].
+* waveLimit - couple of numbers which define the smallest and biggest wavevectors of the dispersion map (in rad/mkm).  Default value is [0 700].
+* proj - projection of magnetization (or magnetic field) to plot. Possible values are x, y, z or inp. Default value is z.
+* saveAs - filename to save dispersion map as a picture. The map will be saved in two formats: "*.png" and "*.fig". Default value (empty string) cancels saving.   
+* saveMatAs - filename to save dispersion map as a numeric array in "*.mat" file. It is useful option for postprocessing of the dispersion map. Default value (empty string) cancels saving.
+* interpolate  - interpolation (smoothing) of the map. (false)
+* direction    - direction along which the dispersion is calculated. Possible values are x, y and z. Default is x. 
+* scale        - scale of the map intensity. Possible values are 'log' (logarithmic scale, i.e. dB) or 'norm' (linear scale). Default is 'log'.
+* normalize  - normalize intensity of the map on the minimum value (true).
+* windowFunc - apply window function for FFT tranformation along spatial dimension (false)
+* value      - physical value to plot dispersion map for. Possible values are 'M' (magnetization) or 'H' (magnetic field). Default value is 'M'.
+* zAverage    - average Fourier amplitudes BEFORE FFT along spatial coordinates. May slightly decrease noise level and suppress antisymmetric mode. Default is 'false'.
+
+Example: 
+  sim.plotDispersion('value','M','freqLimit',[0 400], 'proj','x','waveLimit',[-700 700])
