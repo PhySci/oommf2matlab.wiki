@@ -22,4 +22,10 @@ Lets suppose you have already installed the package (if not yet, [do it](/PhySci
     sim.makeFFT('background',true,'proj','z')
     
     Here FFT was calculated for Z projection of magnetization with background subtraction. Result of function execution is _MzFFT.mat_ file with 4D array (in format [frequency, x, y, z]) complex component of FFT.
+
+5. So far, I don't know how to extract time step from micromagnetic models or raw results. Therefore, time step should be defined explicitly for each simulation set. In order to set it, execute method
+
+    sim.setTimeStep(dt)
+
+where dt is time step of simulations (in seconds). Replace dt to appropriate time step (for instance, 1e-12).
  
