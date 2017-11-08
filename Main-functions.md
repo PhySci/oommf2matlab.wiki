@@ -59,5 +59,6 @@ Plot 2D map (wavevector-frequency) of dispersion relation for one projection of 
 * zAverage    - average Fourier amplitudes BEFORE FFT along spatial coordinates. May slightly decrease noise level and suppress antisymmetric mode. Default is 'false'.
 
 Example: 
-  sim.plotDispersion('value','M','freqLimit',[0 400], 'proj','x','waveLimit',[-700 700])
-[[img/dispMxLog.png]]
+    sim.plotDispersion('value','M','freqLimit',[0 400], 'proj','x','waveLimit',[-700 700])
+
+[[img/dispMxLog.png]] Example of dispersion map, obtained with plotDispersion method.
